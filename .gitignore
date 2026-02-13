@@ -27,6 +27,21 @@ wheels/
 venv/
 ENV/
 .venv
+myenv/
+
+start.sh
+
+INSTALL.md
+README.md
+DEPLOYMENT.md
+FOYDANUVCHI_QO'LLANMASI.md
+PROJECT_INFO.md
+QUICK_START.md
+README_IMPROVEMENTS.md
+SUMMARY.md
+TESTING.md
+CHANGELOG.md
+CONTRIBUTING.md
 
 # Environment Variables
 .env
